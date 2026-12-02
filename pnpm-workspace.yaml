@@ -3,8 +3,8 @@ pmOnFail: ignore
 allowBuilds:
   esbuild: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
 minimumReleaseAgeExclude:
   - "@oxlint/binding-darwin-x64@1.91.0"
   - "@oxlint/binding-freebsd-x64@1.91.0"
@@ -19,17 +19,17 @@ minimumReleaseAgeExclude:
   - "@oxlint/binding-win32-ia32-msvc@1.91.0"
   - "@oxlint/binding-win32-x64-msvc@1.91.0"
   - "@oxlint/plugins@1.91.0"
-  - "@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
-  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
+  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0"
   - oxlint@1.91.0
-  - vite-plus@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0
+  - vite-plus@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac || 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8 || 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5 || 1.5.0
 overrides:
   vite@*: "catalog:"
 peerDependencyRules:
